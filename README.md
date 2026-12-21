@@ -1,70 +1,52 @@
-# Hi, I'm Parth 
+# Hi, I'm Parth
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=800&color=58A6FF&width=600&speed=40&deletingSpeed=20&lines=CSE+2027+%7C+Nirma+University;Full-Stack+%7C+AI%2FML+%7C+DL+%7C+Cloud)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=FFFFFF&width=550&speed=40&deletingSpeed=20&lines=CSE+2027+%40+Nirma+University;Backend+%26+AI+Systems+Engineer;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Redis+%C2%B7+PyTorch)](https://git.io/typing-svg)
 
-🎓 Computer Science Undergraduate @ **Nirma University**  
-💻 Full-Stack Developer | ☁️ Cloud Fundamentals | 🤖 AI/ML Enthusiast  
-I build backend-heavy, scalable systems and enjoy integrating modern tech like Redis, Docker, and AI into real-world applications.
+Full-stack & AI/ML engineer building backend-heavy, scalable systems with Python, FastAPI, Redis, Docker, and modern LLM/speech pipelines.
 
 ---
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parth-to-syntax/parth-to-syntax/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parth-to-syntax/parth-to-syntax/output/github-snake.svg"/>
-  <img alt="github-snake" src="https://raw.githubusercontent.com/parth-to-syntax/parth-to-syntax/output/github-snake.svg"/>
-</picture>
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parth-to-syntax&theme=tokyonight)
-## 📊 GitHub Analytics
+## 📊 GitHub Dashboard
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parth-to-syntax&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=parth-to-syntax&show_icons=true&include_all_commits=true&count_private=true&hide_title=false&bg_color=000000&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff&border_color=262626&border_radius=12" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parth-to-syntax&layout=compact&langs_count=6&hide=html,css&bg_color=000000&title_color=ffffff&text_color=a3a3a3&border_color=262626&border_radius=12" width="49%" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=parth-to-syntax&background=000000&border=262626&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a3a3a3&sideLabels=a3a3a3&dates=737373&border_radius=12" width="99%" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parth-to-syntax&bg_color=000000&color=a3a3a3&line=ffffff&point=ffffff&area=true&area_color=262626&hide_border=false&custom_title=Contribution%20Activity" width="99%" alt="Contribution Activity Graph" />
 </p>
 
 ---
 
-## 📚 Education
-**B.Tech in Computer Science & Engineering**  
-Nirma University (2023–2027)  
-🎓 *Minor in Adaptive AI*
+## 🚀 Featured Systems
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| **MargDarshak** | Traffic ops & incident co-pilot (25 REST APIs, congestion-aware routing) | `FastAPI` `React` `PostGIS` `Redis` `Whisper` |
+| **Sahay** | AI HR intelligence platform (serverless webhooks, PII redaction, RAG) | `AWS Lambda` `SQS` `MongoDB` `DistilBERT` `Llama 3.2` |
+| **Impact** | Real-time multilingual voice deepfake detector (94% accuracy, 5 languages) | `PyTorch` `WavLM` `AASIST` `FastAPI` |
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-### 💻 Languages
-<a href="https://docs.oracle.com/en/java/" target="_blank"><img src="https://skillicons.dev/icons?i=java"/></a>
-<a href="https://docs.python.org/3/" target="_blank"><img src="https://skillicons.dev/icons?i=python"/></a>
-<a href="https://en.cppreference.com/" target="_blank"><img src="https://skillicons.dev/icons?i=cpp"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js"/></a>
-
-### 🌐 Web & Backend
-<a href="https://react.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=react"/></a>
-<a href="https://nodejs.org/en/docs" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs"/></a>
-<a href="https://expressjs.com/" target="_blank"><img src="https://skillicons.dev/icons?i=express"/></a>
-<a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://skillicons.dev/icons?i=fastapi"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://skillicons.dev/icons?i=html"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://skillicons.dev/icons?i=css"/></a>
-
-### 🗄️ Databases & Caching
-<a href="https://www.postgresql.org/docs/" target="_blank"><img src="https://skillicons.dev/icons?i=postgres"/></a>
-<a href="https://dev.mysql.com/doc/" target="_blank"><img src="https://skillicons.dev/icons?i=mysql"/></a>
-<a href="https://www.mongodb.com/docs/" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb"/></a>
-<a href="https://redis.io/docs/" target="_blank"><img src="https://skillicons.dev/icons?i=redis"/></a>
-
-### 🤖 AI / ML
-<a href="https://pytorch.org/docs/" target="_blank"><img src="https://skillicons.dev/icons?i=pytorch"/></a>
-<a href="https://huggingface.co/docs/transformers" target="_blank"><img src="https://skillicons.dev/icons?i=huggingface"/></a>
-
-**Also working with:** PyTorch · WavLM · LangChain / LangGraph · NLP · Transformers
-
-### ⚙️ Tools & DevOps
-<a href="https://git-scm.com/doc" target="_blank"><img src="https://skillicons.dev/icons?i=git"/></a>
-<a href="https://docs.github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github"/></a>
-<a href="https://docs.docker.com/" target="_blank"><img src="https://skillicons.dev/icons?i=docker"/></a>
-<a href="https://www.kernel.org/doc/html/latest/" target="_blank"><img src="https://skillicons.dev/icons?i=linux"/></a>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,react,nodejs,express,fastapi&theme=dark&perline=9" alt="Languages & Frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,pytorch,huggingface,docker,git,linux&theme=dark&perline=9" alt="Data, AI & DevOps" />
+</p>
 
 ---
 
-## 🔗 Connect With Me
+## 🎓 Education
+**B.Tech in Computer Science & Engineering** · Minor in Adaptive AI  
+Nirma University (2023–2027)
 
-- 💼 **LinkedIn:** [Parth Srivastava](https://www.linkedin.com/in/parth-srivastava-aa6b032aa/)
-- 📧 **Email:** parth.srivastava660@gmail.com
+## 🔗 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-srivastava-aa6b032aa/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://parthsrivastava.in)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parth.srivastava660@gmail.com)
