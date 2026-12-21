@@ -12,18 +12,9 @@
 
 ### `~/whoami`
 
-```text
-parth@nirma-os:~$ whoami --verbose
---------------------------------------------------------------------------
-identity   : Parth Srivastava (@parth-to-syntax)
-education  : B.Tech CSE (2023-2027) | Minor in Adaptive AI | Nirma Univ.
-focus      : Backend & AI/ML Systems | APIs | Geospatial | Speech & LLM
-core_stack : Python, FastAPI, PostgreSQL/PostGIS, Redis, Docker, PyTorch
-highlights : - #6 Student Category (38k+) @ HCL GUVI Buildathon (India AI)
-             - 1st Runner-Up @ Aetrix 2026 (Smart Transportation)
-             - 1st Runner-Up @ Breach Hackathon 2026 (PDEU)
-status     : Open to Backend & AI/ML Internships / Full-Time Roles
-```
+<p align="center">
+  <img src="./assets/whoami.svg" alt="Parth Srivastava Profile Summary" width="100%" />
+</p>
 
 ---
 
