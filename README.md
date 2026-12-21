@@ -51,5 +51,5 @@ status     │ Open to Backend / AI-ML Internships & Full-Time Roles
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,react,nodejs,express,fastapi&theme=dark&perline=9" alt="Languages & Frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,pytorch,huggingface,docker,git,linux&theme=dark&perline=9" alt="Data, AI & DevOps" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,pytorch,aws,docker,git,linux&theme=dark&perline=9" alt="Data, AI & DevOps" />
 </p>
