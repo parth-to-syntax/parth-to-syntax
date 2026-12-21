@@ -1,52 +1,55 @@
-# Hi, I'm Parth
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=FFFFFF&width=550&speed=40&deletingSpeed=20&lines=CSE+2027+%40+Nirma+University;Backend+%26+AI+Systems+Engineer;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Redis+%C2%B7+PyTorch)](https://git.io/typing-svg)
-
-Full-stack & AI/ML engineer building backend-heavy, scalable systems with Python, FastAPI, Redis, Docker, and modern LLM/speech pipelines.
-
----
-
-## 📊 GitHub Dashboard
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=parth-to-syntax&show_icons=true&include_all_commits=true&count_private=true&hide_title=false&bg_color=000000&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff&border_color=262626&border_radius=12" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parth-to-syntax&layout=compact&langs_count=6&hide=html,css&bg_color=000000&title_color=ffffff&text_color=a3a3a3&border_color=262626&border_radius=12" width="49%" alt="Top Languages" />
+  <img src="./assets/banner.svg" alt="Parth Srivastava — Backend & AI/ML Systems Engineer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=parth-to-syntax&background=000000&border=262626&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a3a3a3&sideLabels=a3a3a3&dates=737373&border_radius=12" width="99%" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parth-to-syntax&bg_color=000000&color=a3a3a3&line=ffffff&point=ffffff&area=true&area_color=262626&hide_border=false&custom_title=Contribution%20Activity" width="99%" alt="Contribution Activity Graph" />
+  <a href="https://parthsrivastava.in"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/parth-srivastava-aa6b032aa/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" alt="LinkedIn" /></a>
+  <a href="mailto:parth.srivastava660@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Email" /></a>
 </p>
 
 ---
 
-## 🚀 Featured Systems
+### `~/whoami`
 
-| Project | Focus | Stack |
+```text
+parth@nirma-os:~$ whoami --verbose
+────────────────────────────────────────────────────────────────────────
+identity   │ Parth Srivastava (@parth-to-syntax)
+education  │ B.Tech CSE (2023–2027) · Minor in Adaptive AI · Nirma Univ.
+focus      │ Backend & AI/ML Systems · APIs · Geospatial · Speech/LLM
+stack      │ Python · FastAPI · PostgreSQL/PostGIS · Redis · Docker · PyTorch
+wins       │ #6 Student Category (38k+) @ HCL GUVI Buildathon (India AI Impact)
+           │ 1st Runner-Up @ Aetrix 2026 (Smart Transportation)
+           │ 1st Runner-Up @ Breach Hackathon 2026 (PDEU)
+status     │ Open to Backend / AI-ML Internships & Full-Time Roles
+```
+
+---
+
+### `~/telemetry`
+
+<p align="center">
+  <img src="./assets/telemetry-dashboard.svg" alt="Self-Hosted GitHub Telemetry Dashboard" width="100%" />
+</p>
+
+<sub>Generated daily via GitHub Actions GraphQL + REST API — zero third-party stat hosts.</sub>
+
+---
+
+### `~/systems`
+
+| System | Architecture & Impact | Stack |
 | :--- | :--- | :--- |
-| **MargDarshak** | Traffic ops & incident co-pilot (25 REST APIs, congestion-aware routing) | `FastAPI` `React` `PostGIS` `Redis` `Whisper` |
-| **Sahay** | AI HR intelligence platform (serverless webhooks, PII redaction, RAG) | `AWS Lambda` `SQS` `MongoDB` `DistilBERT` `Llama 3.2` |
-| **Impact** | Real-time multilingual voice deepfake detector (94% accuracy, 5 languages) | `PyTorch` `WavLM` `AASIST` `FastAPI` |
+| **MargDarshak** | Traffic ops & incident co-pilot — 25 REST APIs, OSMnx/NetworkX/Yen's K-shortest paths, Whisper voice dispatch | `FastAPI` `React` `PostGIS` `Redis` |
+| **Sahay** | AI HR intelligence platform — webhooks, spaCy PII redaction, DistilBERT, MiniLM vectors, Llama 3.2/Groq RAG | `AWS Lambda` `SQS` `API Gateway` `MongoDB` |
+| **Impact** | Multilingual voice deepfake detector — 94% accuracy across 5 Indian languages | `PyTorch` `WavLM` `AASIST` `OC-Softmax` `FastAPI` |
 
 ---
 
-## 🛠️ Tech Stack
+### `~/stack`
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,react,nodejs,express,fastapi&theme=dark&perline=9" alt="Languages & Frameworks" /><br/>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,pytorch,huggingface,docker,git,linux&theme=dark&perline=9" alt="Data, AI & DevOps" />
 </p>
-
----
-
-## 🎓 Education
-**B.Tech in Computer Science & Engineering** · Minor in Adaptive AI  
-Nirma University (2023–2027)
-
-## 🔗 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-srivastava-aa6b032aa/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://parthsrivastava.in)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parth.srivastava660@gmail.com)
